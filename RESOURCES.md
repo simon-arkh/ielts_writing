@@ -2,7 +2,7 @@
 
 [Главная](README.md) · [Task 1](TASK-1.md) · [Task 2](TASK-2.md) · [Практика](practice/README.md)
 
-Файлы репозитория можно открыть в [папке ресурсов](resources/).
+Открыть [все PDF в репозитории](#pdf-в-репозитории) или [папку ресурсов](resources/).
 
 **Общие PDF.** [Дескрипторы для четырёх критериев](https://ielts.org/cdn/Guides/ielts-writing-band-descriptors.pdf) · [Задания и полные ответы с оценками экзаменаторов](https://cdn.ielts.org/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf)
 
@@ -27,6 +27,24 @@
 | **Grammatical Range and Accuracy** | [Complex Sentences · IELTS Advantage](https://www.ieltsadvantage.com/2015/03/27/ielts-writing-complex-sentence/) · [Writing Tips Workbook · PDF IELTS Advantage](https://www.ieltsadvantage.com/wp-content/uploads/2025/11/IELTS-Writing-Tips-Workbook.pdf)                                                             | Используйте свои материалы по [clauses](resources/Task_1/Grammatical%20Range%20and%20Accuracy/3.6.2-Clauses-PDF.pdf), *conditionals* и *modal verbs* для редактирования готовых предложений. Начните с двух повторяющихся ошибок в собственных текстах.                                                                                                                                                                            |
 
 [100 вопросов для практики · IELTS Advantage](https://www.ieltsadvantage.com/2015/07/15/100-ielts-writing-sample-questions/) · [Коллекция студенческих ответов Band 7–9 · IELTS Advantage](https://www.ieltsadvantage.com/2023/01/15/ielts-writing-task-2-sample-essays/)
+
+## PDF в репозитории
+
+### Task 1 и общая грамматика
+
+| Раздел | PDF |
+| --- | --- |
+| Coherence and Cohesion | [Группировка данных и связность · практический лист](practice/Task1.pdf) |
+| Grammatical Range and Accuracy | [Clauses · придаточные предложения](resources/Task_1/Grammatical%20Range%20and%20Accuracy/3.6.2-Clauses-PDF.pdf) (для обоих заданий) |
+
+### Task 2
+
+| Раздел | PDF |
+| --- | --- |
+| Coherence and Cohesion | [Linkers and General Nouns · связки и общие существительные](resources/Task_2/Coherence%20and%20Cohesion/IELTS_Task_2_Linkers_and_General_Nouns.pdf) · [Ordering Your Ideas · порядок аргументов](resources/Task_2/Coherence%20and%20Cohesion/IELTS_Task_2_Ordering_Your_Ideas.pdf) · [Repetition and Lexical Chains · повторы и лексические цепочки](resources/Task_2/Coherence%20and%20Cohesion/IELTS_Task_2_Repetition_and_Lexical_Chains.pdf) |
+| Grammatical Range and Accuracy | [Conditionals · условные предложения](resources/Task_2/Grammatical%20Range%20and%20Accuracy/IELTS_Task_2_Conditionals.pdf) · [Modal Verbs · модальные глаголы](resources/Task_2/Grammatical%20Range%20and%20Accuracy/IELTS_Task_2_Modal_Verbs.pdf) |
+| Lexical Resource | [Hedging · осторожные формулировки](resources/Task_2/Lexical%20Resource/IELTS_Hedging.pdf) · [Language for Different Questions · лексика для разных вопросов](resources/Task_2/Lexical%20Resource/IELTS_Task_2_Language_for_Different_Questions.pdf) |
+| Task Response | [Writing Structures Guide · структуры эссе](resources/Task_2/Task%20Response/IELTS-Writing-Structures-Guide.pdf) |
 
 ## Видео и Listening
 
