@@ -50,5 +50,3 @@
 
 - **We Learn Idiomas** — [YouTube-канал с записями для практики IELTS Listening](https://www.youtube.com/@welearnidiomas).
 - **IELTS Advantage** — [YouTube-канал](https://www.youtube.com/@IELTSAdvantage) · [как выбрать ключевые особенности графика](https://www.youtube.com/watch?v=esVd0749hts) · [курс по Task 2](https://www.youtube.com/watch?v=wzdG66VK75c).
-- **BBC Learning English** — [YouTube-канал](https://www.youtube.com/@bbclearningenglish) · [6 Minute English с текстами выпусков](https://www.bbc.co.uk/learningenglish/english/features/6-minute-english).
-- **British Council** — [официальная практика Listening с заданиями](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/listening).
